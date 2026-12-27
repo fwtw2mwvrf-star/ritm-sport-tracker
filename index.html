@@ -27,10 +27,10 @@
     </nav>
     <div class="sidebar-bottom"><div class="quote-card"><span class="quote-spark">✳</span><p>Сильнее, шире,<br>собраннее.</p><span>ПЯТЬ МЕСЯЦЕВ РАБОТЫ</span></div><div class="profile"><div class="avatar">Я</div><div><strong>Мой профиль</strong><small>Личные записи</small></div><span class="more">···</span></div></div>
   </aside>
-  <button class="mobile-menu-button" id="mobileMenuButton" aria-label="Открыть меню" aria-expanded="false">☰</button>
-  <div class="drawer-scrim" id="drawerScrim"></div>
+  <button class="mobile-menu-button" id="mobileMenuButton" aria-label="Открыть меню" aria-expanded="false" onclick="document.body.classList.toggle('drawer-open')">☰</button>
+  <div class="drawer-scrim" id="drawerScrim" onclick="document.body.classList.remove('drawer-open')"></div>
   <main class="main-content">
-    <header class="topbar"><div class="mobile-brand">↗ ритм<span>.</span></div><div class="today-label" id="todayLabel"></div><div class="top-actions"><button class="button button-outline" id="goalsButton">Цели</button><button class="button button-outline" id="exportData">↓ Бэкап</button><button class="button button-outline" id="importData">↑ Импорт</button><input id="backupFile" type="file" accept="application/json,.json" hidden><button class="button button-primary" id="quickAdd">＋ Быстрая запись</button></div></header>
+    <header class="topbar"><div class="mobile-brand">↗ ритм<span>.</span></div><div class="today-label" id="todayLabel"></div><div class="top-actions"><button class="button button-outline" id="goalsButton" onclick="openGoals()">Цели</button><button class="button button-outline" id="exportData">↓ Бэкап</button><button class="button button-outline" id="importData">↑ Импорт</button><input id="backupFile" type="file" accept="application/json,.json" hidden><button class="button button-primary" id="quickAdd">＋ Быстрая запись</button></div></header>
     <div id="pageContainer"></div>
     <footer>Личные записи хранятся в этом браузере <span>·</span> Тренируйся с умом и прибавляй постепенно.</footer>
   </main>
@@ -39,6 +39,7 @@
 <script src="app.js?v=3"></script><script>if('serviceWorker'in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js');</script>
 </body>
 </html>
+
 
 
 
