@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f6f7f3">
+  <title>Ритм — мой тренировочный журнал</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="#overview"><span class="brand-mark">↗</span><span>ритм<span class="brand-dot">.</span></span></a>
+    <div class="nav-label">МОЙ ПРОГРЕСС</div>
+    <nav>
+      <button class="nav-item active" data-page="overview"><span class="nav-icon">◫</span>Обзор</button>
+      <button class="nav-item" data-page="plan"><span class="nav-icon">◉</span>План тренировок</button>
+      <button class="nav-item" data-page="nutrition"><span class="nav-icon">◒</span>Питание и вода</button>
+      <button class="nav-item" data-page="metrics"><span class="nav-icon">⌁</span>Замеры тела</button>
+      <button class="nav-item" data-page="strength"><span class="nav-icon">↗</span>Силовые показатели</button>
+      <button class="nav-item" data-page="recovery"><span class="nav-icon">☾</span>Сон и восстановление</button>
+      <button class="theme-toggle" id="themeToggle"><span>◐</span><span id="themeLabel">Тёмное оформление</span></button>
+    </nav>
+    <div class="sidebar-bottom"><div class="quote-card"><span class="quote-spark">✳</span><p>Сильнее, шире,<br>собраннее.</p><span>ПЯТЬ МЕСЯЦЕВ РАБОТЫ</span></div><div class="profile"><div class="avatar">Я</div><div><strong>Мой профиль</strong><small>Личные записи</small></div><span class="more">···</span></div></div>
+  </aside>
+  <main class="main-content">
+    <header class="topbar"><div class="mobile-brand">↗ ритм<span>.</span></div><div class="today-label" id="todayLabel"></div><div class="top-actions"><button class="button button-outline" id="exportData">↓ Бэкап</button><button class="button button-outline" id="importData">↑ Импорт</button><input id="backupFile" type="file" accept="application/json,.json" hidden><button class="button button-primary" id="quickAdd">＋ Быстрая запись</button></div></header>
+    <div id="pageContainer"></div>
+    <footer>Личные записи хранятся в этом браузере <span>·</span> Тренируйся с умом и прибавляй постепенно.</footer>
+  </main>
+</div>
+<dialog id="entryDialog"><form id="entryForm"><div class="dialog-head"><div><div class="eyebrow" id="dialogEyebrow">НОВАЯ ЗАПИСЬ</div><h2 id="dialogTitle">Записать подходы</h2></div><button type="button" class="close-button" id="closeDialog" aria-label="Закрыть">×</button></div><div id="dialogFields"></div><div class="dialog-actions"><button type="button" class="button button-ghost" id="cancelDialog">Отмена</button><button type="submit" class="button button-primary">Сохранить <span>↗</span></button></div></form></dialog>
+<script src="app.js"></script><script>if('serviceWorker'in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js');</script>
+</body>
+</html>
