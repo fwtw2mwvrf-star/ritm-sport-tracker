@@ -27,17 +27,10 @@
     </nav>
     <div class="sidebar-bottom"><div class="quote-card"><span class="quote-spark">✳</span><p>Сильнее, шире,<br>собраннее.</p><span>ПЯТЬ МЕСЯЦЕВ РАБОТЫ</span></div><div class="profile"><div class="avatar">Я</div><div><strong>Мой профиль</strong><small>Личные записи</small></div><span class="more">···</span></div></div>
   </aside>
-  <nav class="mobile-nav" aria-label="Разделы приложения">
-    <button class="mobile-nav-item active" data-page="overview"><span>◫</span><small>Обзор</small></button>
-    <button class="mobile-nav-item" data-page="plan"><span>◉</span><small>Тренировки</small></button>
-    <button class="mobile-nav-item" data-page="nutrition"><span>◒</span><small>Питание</small></button>
-    <button class="mobile-nav-item" data-page="metrics"><span>⌁</span><small>Замеры</small></button>
-    <button class="mobile-nav-item" data-page="strength"><span>↗</span><small>Сила</small></button>
-    <button class="mobile-nav-item" data-page="recovery"><span>☾</span><small>Сон</small></button>
-    <button class="mobile-theme" id="mobileThemeToggle" aria-label="Сменить оформление">◐</button>
-  </nav>
+  <button class="mobile-menu-button" id="mobileMenuButton" aria-label="Открыть меню" aria-expanded="false">☰</button>
+  <div class="drawer-scrim" id="drawerScrim"></div>
   <main class="main-content">
-    <header class="topbar"><div class="mobile-brand">↗ ритм<span>.</span></div><div class="today-label" id="todayLabel"></div><div class="top-actions"><button class="button button-outline" id="exportData">↓ Бэкап</button><button class="button button-outline" id="importData">↑ Импорт</button><input id="backupFile" type="file" accept="application/json,.json" hidden><button class="button button-primary" id="quickAdd">＋ Быстрая запись</button></div></header>
+    <header class="topbar"><div class="mobile-brand">↗ ритм<span>.</span></div><div class="today-label" id="todayLabel"></div><div class="top-actions"><button class="button button-outline" id="goalsButton">Цели</button><button class="button button-outline" id="exportData">↓ Бэкап</button><button class="button button-outline" id="importData">↑ Импорт</button><input id="backupFile" type="file" accept="application/json,.json" hidden><button class="button button-primary" id="quickAdd">＋ Быстрая запись</button></div></header>
     <div id="pageContainer"></div>
     <footer>Личные записи хранятся в этом браузере <span>·</span> Тренируйся с умом и прибавляй постепенно.</footer>
   </main>
@@ -46,3 +39,5 @@
 <script src="app.js"></script><script>if('serviceWorker'in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js');</script>
 </body>
 </html>
+
+
